@@ -1,0 +1,28 @@
+Custom character voices in this folder
+======================================
+
+These voices were made by the people below and are used with thanks. They stay the
+work of their authors and are not covered by the licence of the pack.
+
+Licence of the voices marked with *:
+  Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+  (CC BY-NC-ND 4.0)  https://creativecommons.org/licenses/by-nc-nd/4.0/
+The files are only renamed for the character slot they are used in.
+
+* Poochy            DarbyMcC2012!!     GameBanana 95451
+* Cheep Cheep       YouthfulAngelF     GameBanana 95957
+* Swoop             YouthfulAngelF     GameBanana 95635
+* Peepa             YouthfulAngelF     GameBanana 94838
+* Coin Coffer       YouthfulAngelF     GameBanana 95956
+* Kritter           The-Racer          GameBanana 81197
+* Baby Waluigi      Cillow             GameBanana 703630
+* Baby Wario        Oddzoff            GameBanana 246947
+* Knuckles          Chiller7           GameBanana 246843   (used with permission;
+                                       built from the sound files of the download)
+  Chargin' Chuck    Porko, UltraWario
+  Petey Piranha     DJLowgey, UltraWario
+  King Bob-omb      UltraWario
+  Shy Guy           Helix, Yoshidude4, Xeno
+  Baby Rosalina     TailsCraft
+
+Characters and original sounds: Nintendo. Knuckles: SEGA. Kritter: Nintendo / Rare.

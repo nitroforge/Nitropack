@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>Mario Kart Nitro</name>
+  <coder>NitroForge</coder>
+  <version>1.3</version>
+  <release_date>20261227</release_date>
+  <short_description>Play and update the Nitro pack</short_description>
+  <long_description>Starts Mario Kart Nitro from the SD card and keeps it up to date.
+
+You need your own Mario Kart Wii disc (Europe, America or Japan) and the Nitro pack on the SD card.
+
+Updates load only the files that have changed. Saves and the My Stuff folder are never touched.</long_description>
+  <ahb_access/>
+</app>
