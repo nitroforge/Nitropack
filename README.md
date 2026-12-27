@@ -14,9 +14,9 @@ You do not need to download this repository. Both launchers get the mod from her
 | You play on | Download | What it does |
 |---|---|---|
 | **Windows** | [Windows launcher](https://github.com/nitroforge/NitroLauncher/releases/latest) | Sets up the mod in Dolphin and starts the game |
-| **Wii** | [SD card pack, part 1](https://github.com/nitroforge/Nitropack/releases/latest/download/MarioKartNitro-SD-1.zip) and [part 2](https://github.com/nitroforge/Nitropack/releases/latest/download/MarioKartNitro-SD-2.zip) | The whole mod, ready for the SD card |
-| **Wii Menu** | [Channel (.wad)](https://github.com/nitroforge/Nitropack/releases/latest/download/MarioKartNitro.wad) | Downloads the mod to the SD card on the console |
-| **Homebrew Channel** | [App](https://github.com/nitroforge/Nitropack/releases/latest/download/MarioKartNitro-App.zip) | The same launcher without installing a channel |
+| **Wii** | [SD card pack](https://github.com/nitroforge/Nitropack/releases/latest/download/MarioKartNitro.7z) | The whole mod in one file, ready for the SD card |
+| **Wii Menu** | [Channel (.wad)](https://github.com/nitroforge/Nitropack/releases/download/wii-pack/MarioKartNitro.wad) | Downloads the mod to the SD card on the console |
+| **Homebrew Channel** | [App](https://github.com/nitroforge/Nitropack/releases/download/wii-pack/MarioKartNitro-App.zip) | The same launcher without installing a channel |
 
 You need your own copy of Mario Kart Wii from Europe, America or Japan.
 
@@ -25,7 +25,8 @@ You need your own copy of Mario Kart Wii from Europe, America or Japan.
 Your Wii needs the Homebrew Channel. If you do not have it yet, follow [wii.hacks.guide](https://wii.hacks.guide/).
 
 1. Use an SD card with at least 8 GB, formatted as FAT32.
-2. Unzip both parts of the SD card pack to the root of the card and merge the folders.
+2. Download [MarioKartNitro.7z](https://github.com/nitroforge/Nitropack/releases/latest/download/MarioKartNitro.7z) and unzip everything to the root of the card.
+   Windows 11 opens the file by itself, for older versions use [7-Zip](https://www.7-zip.org/).
 3. Put the card and your disc into the console.
 4. Open **Mario Kart Nitro** in the Homebrew Channel and choose **Play**.
 
